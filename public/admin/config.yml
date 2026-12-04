@@ -5,4 +5,32 @@ backend:
 media_folder: "public/img"
 public_folder: "/img"
 
-collections: []
+collections:
+  - name: "opportunities"
+    label: "STEM Opportunities"
+    folder: "public/opportunities"
+    create: true
+    extension: "md"
+    format: "frontmatter"
+    slug: "{{slug}}"
+    fields:
+      - label: "Title"
+        name: "title"
+        widget: "string"
+      - label: "Category"
+        name: "category"
+        widget: "string"
+      - label: "Description"
+        name: "description"
+        widget: "text"
+      - label: "Application Link"
+        name: "application_link"
+        widget: "string"
+      - label: "Deadline"
+        name: "deadline"
+        widget: "datetime"
+        required: false
+      - label: "Image"
+        name: "image"
+        widget: "image"
+        required: false
