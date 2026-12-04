@@ -1,1 +1,8 @@
+backend:
+  name: turbo-github
+  turbo_site_id: ba24a8b8-47d3-48d1-97d9-f95ca37dd1bb
 
+media_folder: "public/img"
+public_folder: "/img"
+
+collections: []
